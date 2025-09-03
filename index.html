@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Weather Animation -->
+    <div class="weather_animation"></div>
+
+    <!-- Weather App Container -->
+    <div class="container">
+        <div class="weather_container">
+            <div class="temp">
+                <p>-- °C</p>
+                <span class="feels_like"></span>
+            </div>
+            <div class="time_location">
+                <p class="city">Loading...</p>
+                <span class="localtime">--:--</span>
+                <p class="region">---</p>
+            </div>
+            <div class="condition">
+                <img class="condition_icon" src="" alt="Weather Icon" />
+                <p class="condition_text">---</p>
+                <p class="humidity_wind"></p>
+            </div>
+            <nav>
+                <form id="searchForm">
+                    <input type="text" placeholder="Search for district/region/city" class="search_area"
+                        aria-label="Search Location" />
+                    <button type="submit">Search</button>
+                </form>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div class="loading_spinner" id="spinner"></div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Weather Sound -->
+    <audio id="weatherSound" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
